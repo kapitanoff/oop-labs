@@ -1,0 +1,79 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f5f9;
+  padding: 30px;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field input,
+.field select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.product-selection {
+  margin-top: 40px;
+}
+
+.product-lists {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 16px;
+  align-items: center;
+}
+
+.product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.product-list select {
+  width: 100%;
+  min-height: 220px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.transfer-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.transfer-buttons button,
+.selection-actions button {
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.selection-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .product-lists {
+    grid-template-columns: 1fr;
+  }
+
+  .transfer-buttons {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
