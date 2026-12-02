@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Матричное приложение — ООП</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./index.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1>Матричное приложение</h1>
+      <p>Демонстрация паттернов Strategy, Observer и Template Method</p>
+    </header>
+
+    <section class="panel">
+      <label for="generator-select">Способ заполнения матрицы</label>
+      <select id="generator-select"></select>
+      <button id="regenerate-button" type="button">Обновить матрицу</button>
+    </section>
+
+    <section class="results">
+      <article class="result-card result-card--matrix">
+        <h2>Матрица 10 × 10</h2>
+        <textarea id="matrix-output" readonly spellcheck="false"></textarea>
+      </article>
+
+      <article class="result-card">
+        <h2>Максимальный элемент</h2>
+        <output id="max-output">—</output>
+      </article>
+
+      <article class="result-card">
+        <h2>Сумма элементов</h2>
+        <output id="sum-output">—</output>
+      </article>
+
+      <article class="result-card">
+        <h2>След матрицы</h2>
+        <output id="trace-output">—</output>
+      </article>
+
+      <article class="result-card">
+        <h2>Минимальный элемент</h2>
+        <output id="min-output">—</output>
+      </article>
+    </section>
+
+    <footer>Лабораторная работа №8 · Объектно-ориентированное программирование</footer>
+  </main>
+</body>
+</html>
